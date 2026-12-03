@@ -1,0 +1,13 @@
+*{
+    margin: 0;
+}
+.menu{
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 150px;
+    align-items: center;
+}
+.div2 img{
+    margin-left: 10px;
+} 
