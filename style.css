@@ -1,5 +1,6 @@
 *{
     margin: 0;
+    font-family: "Suisse Int'l", sans-serif;
 }
 .menu{
     background-color: black;
@@ -11,3 +12,38 @@
 .div2 img{
     margin-left: 10px;
 } 
+.div3{
+    height: 500px;
+    background-color: black;
+
+}
+.div4  img{
+    align-items: center;
+    align-content: center;
+    margin-left: 430px;
+    
+}
+.div5{
+    margin-top: -300px;
+    text-align: center;
+}
+.div5 h1{
+    font-weight: 600;
+}
+.div5 button{
+    margin-top: 50px;
+    border: none;
+    padding: 10px 50px;
+    border-radius: 10px;
+}
+.div6{
+    display: flex;
+    justify-content: space-around;
+}
+.div6 h1{
+    margin-right: 20px;
+    margin-top: -50px;
+    font-size: 10px;
+    color: white;
+    font-weight: 100;
+}
