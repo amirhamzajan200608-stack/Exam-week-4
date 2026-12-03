@@ -194,3 +194,171 @@
         width: 200px;
     }
 }
+.div18 {
+    background-color: black;
+    height: 500px;
+    margin: 0 auto;
+    padding: 20px;
+    padding-top: 50px;
+}
+
+.div19 {
+    color: white;
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.div20 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 140px 140px 120px;
+    gap: 5px;
+}
+
+.div21,
+.div22,
+.div24,
+.div25,
+.div26,
+.div28 {
+    background-color: white;
+    border-radius: 8px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 15px;
+}
+
+.div21 {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+}
+
+.div21 p,
+.div25 p,
+.div22 p,
+.div26 p,
+.div28 p {
+    color: #6385b7;
+    font-size: 11px;
+}
+
+.div22 {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+
+    flex-direction: column;
+    gap: 10px;
+}
+
+.div22 .div23,
+.div26 .div27 {
+    color: black;
+    font-size: 9px;
+}
+
+.div24 {
+    grid-column: 2 / 4;
+    grid-row: 1 / 3;
+    overflow: hidden;
+}
+
+.div24 img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.div25 {
+    grid-column: 4 / 5;
+    grid-row: 1 / 2;
+}
+
+.div26 {
+    grid-column: 4 / 5;
+    grid-row: 2 / 3;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.div28 {
+    grid-column: 1 / 5;
+    grid-row: 3 / 4;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 15px 50px;
+    text-align: left;
+}
+
+.div28 .div29 {
+    color: black;
+    font-size: 9px;
+}
+@media (max-width: 500px) {
+
+    .div18 {
+        height: 100%;
+        padding: 15px;
+    }
+
+    .div19 {
+        font-size: 23px;
+        margin-bottom: 20px;
+    }
+
+    .div20 {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 120px 120px 220px 120px 120px  auto;
+        gap: 7px;
+    }
+
+    .div21 {
+        grid-column: 1 / 2;
+        grid-row: 1 / 2;
+    }
+
+    .div22 {
+        grid-column: 2 / 3;
+        grid-row: 1 / 2;
+    }
+
+    .div24 {
+        grid-column: 1 / 3;
+        grid-row: 2 / 3;
+    }
+
+    .div25 {
+        grid-column: 1 / 3;
+        grid-row: 3 / 4;
+    }
+
+    .div26 {
+        grid-column: 1 / 3;
+        grid-row: 4 / 5;
+    }
+    .div28 {
+        grid-column: 1 / 3;
+        grid-row: 5 / 7;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto;
+        gap: 15px;
+        padding: 20px;
+    }
+    .div21 p,
+    .div22 p,
+    .div25 p,
+    .div26 p,
+    .div28 p {
+        font-size: 11px;
+    }
+    .div22 .div23,
+    .div26 .div27,
+    .div28 .div29 {
+        font-size: 10px;
+    }
+}
