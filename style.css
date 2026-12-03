@@ -362,3 +362,128 @@
         font-size: 10px;
     }
 }
+.div30{
+    height: 500px;
+}
+.div31{
+    position: relative;
+    margin-top: -35px;
+    width: 270px;
+    height: 250px;
+    background-color: #EAEBED;
+    border-radius: 10px;
+    bottom: -35px;
+}
+.div32{
+    width: 160px;
+    height: 50px;
+    background-color: white;
+    padding: 10px;
+    align-items: center;
+    align-content: center;
+}
+.div32 h1{
+    font-size: 10px;
+    font-weight: 400;
+    align-items: center;
+}
+.div31 .div33{
+    width: 160px;
+    height: 5px;
+    background-color: #FFFFFF;
+   
+}
+.div31 {
+    display: flex;
+    gap: 50px;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+}
+.div31 h1{
+    font-size: 10px;
+}
+.div34{
+    width: 250px;
+    height: 300px;
+    background-color: #FFFFFF;
+    border: 1px solid grey;
+    border-radius: 10px;
+}
+.div35{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+}
+.div35 h1{
+    font-size: 10px;
+}
+.div36{
+    width: 210px;
+    height: 2px;
+    background-color: #DADADA;
+    margin-left: 10px;
+    border-radius: 30px;
+}
+.div37{
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.div37 h1{
+    font-size: 10px;
+}
+.div38{
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    align-items: center;
+}
+.div38 h1{
+    font-size: 8px;
+}
+.div39{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding: 10px;
+}
+.div39 h1{
+    font-size: 8px;
+}
+.div40{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding: 10px;
+}
+.div40 h1{
+    font-size: 10px;
+}
+.div41{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    margin-top: 100px;
+}
+.div42{
+    top: 1840px;
+    position: absolute;
+    left: 370px;
+}
+.hp{
+    text-align: center;
+    padding-top: 20px;
+}
+@media (max-width:500px){
+    .div41{
+        flex-direction: column;
+        gap: 50px;
+        align-items: center;
+    }
+    .div42{
+        display: none;
+    }
+}
