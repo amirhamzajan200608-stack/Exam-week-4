@@ -60,3 +60,137 @@
         width: 90%;
     }
 }
+.div7{
+    height: 550px;
+    background-color: #F5F5F5;
+}
+.div7 h1{
+    text-align: center;
+    padding-top: 80px;
+}
+.div8{
+    margin-top: 50px;
+    justify-content: center;
+    display: flex;
+    text-align: justify;
+    gap: 100px;
+}
+.div8 h1{
+    font-size: 15px;
+    width: 20px;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: #FFFFFF;
+    color: #598BE0;
+}
+.div8 h2{
+    font-size: 13px;
+    font-weight: 400;
+    margin-top: 10px;
+}
+.div8 p{
+    font-size: 10px;
+    margin-top: 5px;
+}
+.div13{
+    margin-top: 30px;
+    display: flex;
+    gap: 100px;
+    text-align: justify;
+    justify-content: center;
+}
+.div13 h1{
+    font-size: 15px;
+    width: 20px;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: #FFFFFF;
+    color: #598BE0;
+}
+.div13 h2{
+    font-size: 13px;
+    font-weight: 400;
+    margin-top: 10px;
+}
+.div13 p{
+    font-size: 10px;
+    margin-top: 5px;
+}
+@media (max-width:500px) {
+    .div7{
+        height: 100%;
+    }
+    .div8{
+        flex-direction: column;
+    }
+    .div9{
+        margin-left: 100px;
+        width: 200px;
+        height: 100px;
+        background-color: #FFFFFF;
+        text-align: center;
+        border-radius: 10px;
+    }
+    .div9 h1{
+       margin-left: 70px;
+    }
+    .div10{
+        width: 200px;
+        height: 100px;
+        background-color: #FFFFFF;
+        text-align: center;
+        margin-left: 100px;
+        border-radius: 10px;
+    }
+    .div10 h1{
+        margin-left: 70px;
+    }
+    .div11{
+        margin-left: 100px;
+    }
+    .div12{
+        width: 200px;
+        height: 130px;
+        background-color: #FFFFFF;
+        text-align: center;
+        margin-left: 100px;
+        border-radius: 10px;
+    }
+    .div12 h1{
+        margin-left: 70px;
+    }
+    .div13{
+        flex-direction: column;
+        margin-top: 100px;
+    }
+    .div14 img{
+        margin-left: 100px;
+        width: 200px;
+    }
+    .div15{
+        width: 200px;
+        height: 100px;
+        background-color: #FFFFFF;
+        text-align: center;
+        margin-left: 100px;
+        border-radius: 10px;
+    }
+    .div15 h1{
+        margin-left: 70px;
+    }
+    .div16{
+        width: 200px;
+        height: 120px;
+        background-color: #FFFFFF;
+        text-align: center;
+        margin-left: 100px;
+        border-radius: 10px;
+    }
+    .div16 h1{
+        margin-left: 70px;
+    }
+    .div17 img{
+        margin-left: 100px;
+        width: 200px;
+    }
+}
